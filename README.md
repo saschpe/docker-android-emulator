@@ -49,7 +49,7 @@ docker run -it --rm --device /dev/kvm saschpe/android-emulator:37.2-jdk25.0.4_7 
 
 ```Dockerfile
 FROM saschpe/android-emulator:37.2-jdk25.0.4_7
-RUN android sdk install "cmake;3.31.5"
+RUN android sdk install "cmake;4.1.2"
 ```
 
 ## Building
